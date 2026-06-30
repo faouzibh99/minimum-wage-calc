@@ -1,0 +1,105 @@
+/* ── State page styles ── */
+.breadcrumb{font-size:0.78rem;color:var(--gray2);margin-bottom:16px}
+.breadcrumb a{color:var(--purple);text-decoration:none;font-weight:600}
+
+.state-hero{background:var(--white);border-bottom:1px solid var(--border);padding:36px 0 32px}
+.state-hero-inner{display:flex;align-items:flex-start;gap:20px}
+.state-abbr-big{font-size:2.6rem;font-weight:800;color:var(--purple);min-width:76px;text-align:center;background:linear-gradient(135deg,#EEF2FF,#E0E7FF);border-radius:14px;padding:10px 14px;letter-spacing:-0.02em;flex-shrink:0}
+.state-hero h1{font-size:clamp(1.5rem,4vw,2.1rem);font-weight:800;letter-spacing:-0.03em;line-height:1.15;color:var(--ink);margin-bottom:10px}
+.year-tag{background:linear-gradient(135deg,var(--purple),var(--orange));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.state-hero-sub{font-size:0.9rem;color:var(--gray);line-height:1.65;max-width:480px;margin-bottom:18px}
+.quick-facts{display:flex;align-items:center;gap:0;background:var(--bg);border:1.5px solid var(--border);border-radius:12px;padding:11px 16px;flex-wrap:wrap}
+.qf-item{display:flex;flex-direction:column;align-items:center;padding:0 16px}
+.qf-label{font-size:0.62rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--gray2);margin-bottom:3px}
+.qf-item strong{font-size:1.05rem;font-weight:800;color:var(--ink)}
+.qf-sep{width:1px;height:28px;background:var(--border);flex-shrink:0}
+
+/* Layout */
+.calc-section{padding:40px 0 60px}
+.calc-layout{display:grid;grid-template-columns:1fr 300px;gap:24px;align-items:start}
+.calc-main{display:flex;flex-direction:column;gap:18px}
+
+/* Calculator card */
+.calc-card{background:var(--white);border:1.5px solid var(--border);border-radius:16px;padding:30px;box-shadow:var(--shadow)}
+.calc-card h2{font-size:1.3rem;font-weight:800;letter-spacing:-0.02em;margin-bottom:5px;color:var(--ink)}
+.calc-desc{color:var(--gray);font-size:0.86rem;margin-bottom:22px}
+
+.input-group{display:flex;flex-direction:column;gap:6px;margin-bottom:13px}
+.input-group label{font-weight:700;font-size:0.78rem;color:var(--ink2);text-transform:uppercase;letter-spacing:0.05em}
+.input-group input,.input-group select{width:100%;padding:11px 14px;border:1.5px solid var(--border);border-radius:10px;font-size:0.97rem;font-family:'Plus Jakarta Sans',sans-serif;color:var(--ink);background:var(--white);transition:border-color 0.18s}
+.input-group input:focus,.input-group select:focus{outline:none;border-color:var(--purple);box-shadow:0 0 0 3px rgba(91,79,233,0.10)}
+.input-prefix-wrap{position:relative}
+.input-prefix{position:absolute;left:13px;top:50%;transform:translateY(-50%);font-weight:700;color:var(--gray2);pointer-events:none;font-size:1rem}
+.input-prefix-wrap input{padding-left:28px}
+
+/* Results box */
+.results-box{background:linear-gradient(135deg,#EEF2FF,#F5F3FF);border:2px solid rgba(91,79,233,0.18);border-radius:14px;padding:22px;margin-top:18px;text-align:center}
+.results-header{font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--purple);margin-bottom:6px}
+.result-tax{font-size:3rem;font-weight:800;color:var(--purple);letter-spacing:-0.03em;line-height:1}
+.result-tax-label{font-size:0.78rem;color:var(--gray2);font-weight:600;margin-bottom:14px}
+.result-rows{text-align:left;border-top:1px solid rgba(91,79,233,0.15);padding-top:13px;display:flex;flex-direction:column;gap:7px}
+.result-row{display:flex;justify-content:space-between;align-items:center;font-size:0.84rem}
+.result-row span{color:var(--gray)}
+.result-row strong{color:var(--ink);font-weight:700}
+.result-total{background:rgba(91,79,233,0.08);padding:7px 10px;border-radius:8px}
+.result-total span,.result-total strong{font-size:0.95rem;font-weight:800;color:var(--purple)}
+.share-btn-wrap{margin-top:16px}
+
+/* City rate table */
+.city-table{width:100%;border-collapse:collapse;font-size:0.84rem}
+.city-table th{text-align:left;font-weight:700;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--gray2);padding:8px 12px;border-bottom:2px solid var(--border)}
+.city-table td{padding:9px 12px;border-bottom:1px solid var(--border);color:var(--ink)}
+.city-table tr:last-child td{border-bottom:none}
+.city-table tr:hover td{background:var(--bg)}
+.city-rate{font-weight:700;color:var(--purple)}
+
+/* Exemption badges */
+.exemption-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:12px}
+.exemption-badge{padding:10px 12px;border-radius:10px;text-align:center;font-size:0.78rem;font-weight:700}
+.exempt-yes{background:#F0FDF4;color:#16A34A;border:1px solid #BBF7D0}
+.exempt-no{background:#FEF2F2;color:var(--red);border:1px solid #FECACA}
+.exemption-badge .ex-icon{font-size:1.1rem;display:block;margin-bottom:4px}
+
+/* Info card */
+.info-card{background:var(--white);border:1.5px solid var(--border);border-radius:14px;padding:22px}
+.info-card h3{font-size:0.97rem;font-weight:800;margin-bottom:10px;color:var(--ink)}
+.info-card p{font-size:0.86rem;color:var(--gray);line-height:1.7;margin-bottom:10px}
+.info-card ul{padding-left:18px;display:flex;flex-direction:column;gap:5px}
+.info-card li{font-size:0.84rem;color:var(--gray);line-height:1.6}
+.info-card li strong{color:var(--ink)}
+
+/* Sidebar */
+.calc-sidebar{display:flex;flex-direction:column;gap:14px;position:sticky;top:76px}
+.sidebar-card{background:var(--white);border:1.5px solid var(--border);border-radius:14px;padding:18px}
+.sidebar-card h4{font-size:0.82rem;font-weight:800;color:var(--ink);margin-bottom:11px;text-transform:uppercase;letter-spacing:0.05em}
+.facts-list{display:flex;flex-direction:column;gap:7px}
+.fact-row{display:flex;justify-content:space-between;align-items:center;font-size:0.81rem;padding-bottom:7px;border-bottom:1px solid var(--border)}
+.fact-row:last-child{border-bottom:none;padding-bottom:0}
+.fact-row span{color:var(--gray);font-weight:500}
+.fact-row strong{color:var(--ink);font-weight:700}
+
+/* Dark mode */
+body.dark .state-hero{background:#13131A;border-color:#2A2A3A}
+body.dark .calc-card,.body.dark .info-card,.body.dark .sidebar-card{background:#1A1A24;border-color:#2A2A3A}
+body.dark .info-card,body.dark .sidebar-card{background:#1A1A24;border-color:#2A2A3A}
+body.dark .quick-facts{background:#13131A}
+body.dark .results-box{background:linear-gradient(135deg,rgba(91,79,233,0.15),rgba(91,79,233,0.08))}
+body.dark .input-group input,body.dark .input-group select{background:#13131A;color:#F0F0F8}
+body.dark .city-table tr:hover td{background:#13131A}
+
+@media(max-width:720px){
+  .calc-layout{grid-template-columns:1fr}
+  .calc-sidebar{position:static}
+  .state-hero-inner{flex-direction:column}
+  .exemption-grid{grid-template-columns:1fr 1fr}
+  .result-tax{font-size:2.4rem}
+  .qf-item{padding:0 10px}
+}
+
+/* Minimum wage page specific */
+.comparison-table{width:100%;border-collapse:collapse;font-size:0.85rem}
+.comparison-table th{text-align:left;font-weight:700;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--gray2);padding:9px 12px;border-bottom:2px solid var(--border)}
+.comparison-table td{padding:10px 12px;border-bottom:1px solid var(--border);color:var(--ink)}
+.comparison-table tr:last-child td{border-bottom:none}
+.wage-up{color:var(--green);font-weight:700}
+.increase-pill{display:inline-flex;align-items:center;gap:4px;background:#DCFCE7;color:#16A34A;font-size:0.72rem;font-weight:700;padding:3px 10px;border-radius:99px}

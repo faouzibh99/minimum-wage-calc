@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Minimum Wage Calculator 2026 — All 50 States | MinWageCalc</title>
+<meta name="description" content="Free minimum wage calculator for all 50 US states. See your 2026 hourly rate, annual salary, and tipped wage — updated with the latest state increases."/>
+<link rel="canonical" href="https://minwagecalc.app/"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "MinWageCalc",
+  "url": "https://minwagecalc.app",
+  "description": "Free minimum wage calculators for all 50 US states \u2014 2026 rates, annual salary estimates, and tipped wage info.",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://minwagecalc.app/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}</script>
+</head>
+<body>
+<header class="site-header"><div class="container header-inner">
+<a href="index.html" class="logo"><div class="logo-mark">💵</div>MinWage<span class="accent">Calc</span></a>
+<nav><a href="index.html">All States</a><a href="blog.html">Blog</a><a href="about.html">About</a><button class="dark-toggle" onclick="toggleDark()">🌙</button></nav>
+</div></header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-eyebrow"><span class="live-dot"></span>Free · No Sign-Up · 2026 Rates · 21 States Increasing</div>
+    <h1>Minimum Wage<br/><em>Calculator 2026</em></h1>
+    <p class="hero-sub">Find your state below to see the exact 2026 minimum wage, your annual salary estimate, and tipped wage rules.</p>
+    <div class="trust-row">
+      <div class="trust-item"><span class="trust-icon">✓</span><span>100% Free</span></div>
+      <div class="trust-sep"></div>
+      <div class="trust-item"><span class="trust-icon">✓</span><span>No Sign-Up</span></div>
+      <div class="trust-sep"></div>
+      <div class="trust-item"><span class="trust-icon">✓</span><span>2026 Official Rates</span></div>
+      <div class="trust-sep"></div>
+      <div class="trust-item"><span class="trust-icon">✓</span><span>Annual Salary Calc</span></div>
+      <div class="trust-sep"></div>
+      <div class="trust-item"><span class="trust-icon">⚡</span><span>Instant Results</span></div>
+    </div>
+    <a href="#states" class="btn-primary hero-btn">Choose Your State ↓</a>
+    <div class="hero-stats">
+      <div><strong>51</strong><span>States + DC</span></div>
+      <div><strong>21</strong><span>States Increasing in 2026</span></div>
+      <div><strong>$17.95</strong><span>Highest (DC)</span></div>
+      <div><strong>$7.25</strong><span>Federal Floor</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="container ad-slot"><div class="ad-label">Advertisement</div><div class="ad-placeholder">Ad Space — 728×90</div></div>
+
+<section class="state-grid-section" id="states">
+  <div class="container">
+    <p class="section-eyebrow">Select Your State</p>
+    <h2 class="section-title">Minimum Wage Calculator by State</h2>
+    <p class="section-sub">21 states are raising their minimum wage in 2026. Click your state for the exact rate and annual salary calculator.</p>
+    <div class="state-search-wrap">
+      <input type="text" placeholder="🔍  Search your state..." oninput="filterStates(this.value)"/>
+    </div>
+    <div class="state-grid" id="state-grid"><a href="alabama-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">AL</div>
+      <div class="state-info"><div class="state-name">Alabama</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="alaska-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">AK</div>
+      <div class="state-info"><div class="state-name">Alaska</div><div class="state-rate-text">$14.00/hr</div></div>
+      <span class="rate-badge rate-mid">Mid</span>
+    </a>
+<a href="arizona-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">AZ</div>
+      <div class="state-info"><div class="state-name">Arizona</div><div class="state-rate-text">$15.15/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="arkansas-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">AR</div>
+      <div class="state-info"><div class="state-name">Arkansas</div><div class="state-rate-text">$11.00/hr</div></div>
+      <span class="rate-badge rate-mid">Mid</span>
+    </a>
+<a href="california-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">CA</div>
+      <div class="state-info"><div class="state-name">California</div><div class="state-rate-text">$16.90/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="colorado-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">CO</div>
+      <div class="state-info"><div class="state-name">Colorado</div><div class="state-rate-text">$15.16/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="connecticut-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">CT</div>
+      <div class="state-info"><div class="state-name">Connecticut</div><div class="state-rate-text">$16.94/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="delaware-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">DE</div>
+      <div class="state-info"><div class="state-name">Delaware</div><div class="state-rate-text">$15.00/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="florida-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">FL</div>
+      <div class="state-info"><div class="state-name">Florida</div><div class="state-rate-text">$15.00/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="georgia-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">GA</div>
+      <div class="state-info"><div class="state-name">Georgia</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="hawaii-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">HI</div>
+      <div class="state-info"><div class="state-name">Hawaii</div><div class="state-rate-text">$16.00/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="idaho-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">ID</div>
+      <div class="state-info"><div class="state-name">Idaho</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="illinois-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">IL</div>
+      <div class="state-info"><div class="state-name">Illinois</div><div class="state-rate-text">$15.00/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="indiana-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">IN</div>
+      <div class="state-info"><div class="state-name">Indiana</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="iowa-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">IA</div>
+      <div class="state-info"><div class="state-name">Iowa</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="kansas-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">KS</div>
+      <div class="state-info"><div class="state-name">Kansas</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="kentucky-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">KY</div>
+      <div class="state-info"><div class="state-name">Kentucky</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="louisiana-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">LA</div>
+      <div class="state-info"><div class="state-name">Louisiana</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="maine-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">ME</div>
+      <div class="state-info"><div class="state-name">Maine</div><div class="state-rate-text">$15.10/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="maryland-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">MD</div>
+      <div class="state-info"><div class="state-name">Maryland</div><div class="state-rate-text">$15.00/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="massachusetts-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">MA</div>
+      <div class="state-info"><div class="state-name">Massachusetts</div><div class="state-rate-text">$15.00/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="michigan-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">MI</div>
+      <div class="state-info"><div class="state-name">Michigan</div><div class="state-rate-text">$13.73/hr</div></div>
+      <span class="rate-badge rate-mid">Mid</span>
+    </a>
+<a href="minnesota-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">MN</div>
+      <div class="state-info"><div class="state-name">Minnesota</div><div class="state-rate-text">$11.41/hr</div></div>
+      <span class="rate-badge rate-mid">Mid</span>
+    </a>
+<a href="mississippi-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">MS</div>
+      <div class="state-info"><div class="state-name">Mississippi</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="missouri-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">MO</div>
+      <div class="state-info"><div class="state-name">Missouri</div><div class="state-rate-text">$15.00/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="montana-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">MT</div>
+      <div class="state-info"><div class="state-name">Montana</div><div class="state-rate-text">$10.85/hr</div></div>
+      <span class="rate-badge rate-mid">Mid</span>
+    </a>
+<a href="nebraska-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">NE</div>
+      <div class="state-info"><div class="state-name">Nebraska</div><div class="state-rate-text">$15.00/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="nevada-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">NV</div>
+      <div class="state-info"><div class="state-name">Nevada</div><div class="state-rate-text">$12.00/hr</div></div>
+      <span class="rate-badge rate-mid">Mid</span>
+    </a>
+<a href="new-hampshire-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">NH</div>
+      <div class="state-info"><div class="state-name">New Hampshire</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="new-jersey-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">NJ</div>
+      <div class="state-info"><div class="state-name">New Jersey</div><div class="state-rate-text">$15.92/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="new-mexico-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">NM</div>
+      <div class="state-info"><div class="state-name">New Mexico</div><div class="state-rate-text">$12.00/hr</div></div>
+      <span class="rate-badge rate-mid">Mid</span>
+    </a>
+<a href="new-york-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">NY</div>
+      <div class="state-info"><div class="state-name">New York</div><div class="state-rate-text">$17.00/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="north-carolina-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">NC</div>
+      <div class="state-info"><div class="state-name">North Carolina</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="north-dakota-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">ND</div>
+      <div class="state-info"><div class="state-name">North Dakota</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="ohio-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">OH</div>
+      <div class="state-info"><div class="state-name">Ohio</div><div class="state-rate-text">$11.00/hr</div></div>
+      <span class="rate-badge rate-mid">Mid</span>
+    </a>
+<a href="oklahoma-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">OK</div>
+      <div class="state-info"><div class="state-name">Oklahoma</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="oregon-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">OR</div>
+      <div class="state-info"><div class="state-name">Oregon</div><div class="state-rate-text">$15.05/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="pennsylvania-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">PA</div>
+      <div class="state-info"><div class="state-name">Pennsylvania</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="rhode-island-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">RI</div>
+      <div class="state-info"><div class="state-name">Rhode Island</div><div class="state-rate-text">$16.00/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="south-carolina-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">SC</div>
+      <div class="state-info"><div class="state-name">South Carolina</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="south-dakota-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">SD</div>
+      <div class="state-info"><div class="state-name">South Dakota</div><div class="state-rate-text">$11.85/hr</div></div>
+      <span class="rate-badge rate-mid">Mid</span>
+    </a>
+<a href="tennessee-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">TN</div>
+      <div class="state-info"><div class="state-name">Tennessee</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="texas-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">TX</div>
+      <div class="state-info"><div class="state-name">Texas</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="utah-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">UT</div>
+      <div class="state-info"><div class="state-name">Utah</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="vermont-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">VT</div>
+      <div class="state-info"><div class="state-name">Vermont</div><div class="state-rate-text">$14.42/hr</div></div>
+      <span class="rate-badge rate-mid">Mid</span>
+    </a>
+<a href="virginia-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">VA</div>
+      <div class="state-info"><div class="state-name">Virginia</div><div class="state-rate-text">$12.77/hr</div></div>
+      <span class="rate-badge rate-mid">Mid</span>
+    </a>
+<a href="washington-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">WA</div>
+      <div class="state-info"><div class="state-name">Washington</div><div class="state-rate-text">$17.13/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+<a href="west-virginia-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">WV</div>
+      <div class="state-info"><div class="state-name">West Virginia</div><div class="state-rate-text">$8.75/hr</div></div>
+      <span class="rate-badge rate-mid">Mid</span>
+    </a>
+<a href="wisconsin-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">WI</div>
+      <div class="state-info"><div class="state-name">Wisconsin</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="wyoming-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">WY</div>
+      <div class="state-info"><div class="state-name">Wyoming</div><div class="state-rate-text">$7.25/hr</div></div>
+      <span class="rate-badge rate-low" style="background:#FEF3C7;color:#B45309">Fed Min</span>
+    </a>
+<a href="district-of-columbia-minimum-wage-calculator.html" class="state-card">
+      <div class="state-abbr">DC</div>
+      <div class="state-info"><div class="state-name">District of Columbia</div><div class="state-rate-text">$17.95/hr</div></div>
+      <span class="rate-badge rate-high" style="background:#DCFCE7;color:#16A34A">High</span>
+    </a>
+</div>
+  </div>
+</section>
+
+<div class="container ad-slot"><div class="ad-label">Advertisement</div><div class="ad-placeholder">Ad Space — 728×90</div></div>
+
+<section class="faq-section">
+  <div class="container">
+    <p class="section-eyebrow">Questions</p>
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is the federal minimum wage in 2026?<span class="faq-icon">+</span></button><div class="faq-a">The federal minimum wage is $7.25 per hour, unchanged since 2009. 20 states have no state minimum wage law and default to this federal rate.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Which state has the highest minimum wage in 2026?<span class="faq-icon">+</span></button><div class="faq-a">Washington DC has the highest rate in the country at $17.95/hour. Among states, Washington state is highest at $17.13/hour, followed by New York at $17.00/hour (NYC metro area).</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Which states are raising minimum wage in 2026?<span class="faq-icon">+</span></button><div class="faq-a">21 states are increasing their minimum wage in 2026, including California, New York, Washington, Hawaii, Missouri, Nebraska, and Florida (effective September 30). Most increases took effect January 1, 2026.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How much do tipped employees earn?<span class="faq-icon">+</span></button><div class="faq-a">Federal law allows a tipped minimum cash wage of $2.13/hour, as long as tips bring total pay to at least the full minimum wage. Some states like California, Washington, and Minnesota do not allow any tip credit — tipped workers get the full state minimum wage plus tips.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How is annual salary calculated from hourly wage?<span class="faq-icon">+</span></button><div class="faq-a">Annual salary = Hourly Rate × 40 hours/week × 52 weeks/year. For example, at the federal minimum wage of $7.25/hour, a full-time worker earns $15,080/year before taxes.</div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer"><div class="container footer-inner">
+<div class="footer-brand"><a href="index.html" class="logo"><div class="logo-mark">💵</div>MinWage<span class="accent">Calc</span></a><p>Free minimum wage calculators for all 50 US states — updated for 2026.</p></div>
+<div class="footer-hr"></div>
+<div class="footer-links"><a href="index.html">All States</a><a href="blog.html">Blog</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></div>
+<p class="footer-copy">© 2026 MinWageCalc.app — For informational purposes only.</p>
+</div></footer>
+<script>
+function filterStates(q){var cards=document.querySelectorAll('.state-card');q=q.toLowerCase();cards.forEach(function(c){var t=c.textContent.toLowerCase();c.style.display=t.includes(q)?'':'none';});}
+</script>
+<script>
+function toggleDark(){document.body.classList.toggle('dark');var b=document.querySelector('.dark-toggle');b.textContent=document.body.classList.contains('dark')?'☀️':'🌙';localStorage.setItem('theme',document.body.classList.contains('dark')?'dark':'light');}
+function toggleFaq(btn){var a=btn.nextElementSibling;var i=btn.querySelector('.faq-icon');var o=a.classList.contains('open');document.querySelectorAll('.faq-a').forEach(function(x){x.classList.remove('open');});document.querySelectorAll('.faq-icon').forEach(function(x){x.textContent='+';});if(!o){a.classList.add('open');i.textContent='−';}}
+window.addEventListener('load',function(){if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark');var b=document.querySelector('.dark-toggle');if(b)b.textContent='☀️';}});
+</script>
+</body></html>

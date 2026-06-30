@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>About MinWageCalc — Free US Minimum Wage Calculators</title>
+<meta name="description" content="MinWageCalc provides free, accurate minimum wage calculators for all 50 US states with official 2026 rates."/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/><link rel="stylesheet" href="article.css"/></head>
+<body><header class="site-header"><div class="container header-inner"><a href="index.html" class="logo"><div class="logo-mark">💵</div>MinWage<span class="accent">Calc</span></a><nav><a href="index.html">All States</a><a href="blog.html">Blog</a><a href="about.html">About</a><button class="dark-toggle" onclick="toggleDark()">🌙</button></nav></div></header>
+<article class="article-container">
+<div class="article-meta"><a href="index.html">← All States</a></div>
+<h1>About MinWageCalc</h1>
+<p class="article-lead">MinWageCalc gives you the exact 2026 minimum wage for any US state — and instantly calculates what that means for your annual, weekly, and monthly salary.</p>
+<h2>Why We Built This</h2>
+<p>Minimum wage changes every year in many states, and tracking which rate applies to you — especially with tipped wages, multi-jurisdiction rules, and annual inflation adjustments — is genuinely confusing. We built a simple, accurate tool to answer one question fast: "What is minimum wage where I am, and what does it mean for my paycheck?"</p>
+<h2>Our Data</h2>
+<p>Rates are sourced from official state labor department publications and verified payroll compliance sources, current as of early 2026. We update this data as new increases are signed into law.</p>
+<h2>100% Free</h2>
+<p>MinWageCalc is and will always be free. No account, no email, no paywalls — supported by non-intrusive advertising.</p>
+<h2>Disclaimer</h2>
+<p>This tool provides estimates for informational purposes only and is not legal or payroll advice. Always verify with your state labor department or a qualified HR/payroll professional for compliance purposes.</p>
+<div class="article-cta"><h3>Check Your State's Rate</h3><a href="index.html" class="btn-primary">Choose My State →</a></div>
+</article><footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><a href="index.html" class="logo"><div class="logo-mark">💵</div>MinWage<span class="accent">Calc</span></a><p>Free minimum wage calculators for all 50 US states.</p></div><div class="footer-hr"></div><div class="footer-links"><a href="index.html">All States</a><a href="blog.html">Blog</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></div><p class="footer-copy">© 2026 MinWageCalc.app — For informational purposes only.</p></div></footer><script>function toggleDark(){document.body.classList.toggle('dark');var b=document.querySelector('.dark-toggle');b.textContent=document.body.classList.contains('dark')?'☀️':'🌙';localStorage.setItem('theme',document.body.classList.contains('dark')?'dark':'light');}function toggleFaq(btn){var a=btn.nextElementSibling;var i=btn.querySelector('.faq-icon');var o=a.classList.contains('open');document.querySelectorAll('.faq-a').forEach(function(x){x.classList.remove('open');});document.querySelectorAll('.faq-icon').forEach(function(x){x.textContent='+';});if(!o){a.classList.add('open');i.textContent='−';}}window.addEventListener('load',function(){if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark');var b=document.querySelector('.dark-toggle');if(b)b.textContent='☀️';}});</script></body></html>
